@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="calculadora">
+        <div class="titulo">Calculadora de cabrones</div>
+        
+        <div class="pantalla" id="pantalla">0</div>
+
+        <div class="botones">
+            <button onclick="presionar('7')">7</button>
+            <button onclick="presionar('8')">8</button>
+            <button onclick="presionar('9')">9</button>
+            <button class="operador" onclick="presionar('+/-')">+/-</button>
+            <button class="operador" onclick="presionar('borrar')">→</button>
+
+            <button onclick="presionar('4')">4</button>
+            <button onclick="presionar('5')">5</button>
+            <button onclick="presionar('6')">6</button>
+            <button class="operador" onclick="presionar('*')">×</button>
+            <button class="operador" onclick="presionar('/')">÷</button>
+
+            <button onclick="presionar('1')">1</button>
+            <button onclick="presionar('2')">2</button>
+            <button onclick="presionar('3')">3</button>
+            <button class="operador" onclick="presionar('-')">−</button>
+            <button class="igual" onclick="presionar('=')">=</button>
+
+            <button class="clear" onclick="presionar('C')">C</button>
+            <button onclick="presionar('0')">0</button>
+            <button onclick="presionar('.')">.</button>
+            <button class="operador" onclick="presionar('+')">+</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

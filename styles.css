@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #0b4a87; /* El azul de tu fondo */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.calculadora {
+    width: 350px;
+    background: #c9d5df; /* Gris azulado de la base */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.titulo {
+    text-align: right;
+    color: #3a6f8f;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.pantalla {
+    background: #eaeaea;
+    border: 3px solid #9b9b9b;
+    border-radius: 8px;
+    height: 70px;
+    font-size: 40px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    box-sizing: border-box;
+}
+
+.botones {
+    display: grid;
+    /* Definimos 5 columnas iguales */
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 10px;
+}
+
+button {
+    height: 55px;
+    font-size: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #e5e5e5;
+    color: #1c5c9c;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    filter: brightness(0.9);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Estilos específicos para las clases */
+.operador {
+    background: #8c8c8c;
+    color: white;
+}
+
+.igual {
+    /* Esta es la clave para que abarque dos filas hacia abajo */
+    grid-row: span 2;
+    height: 100%; 
+    background: #1c5c9c;
+    color: white;
+}
+
+.clear {
+    background: #ff0000;
+    color: white;
+}
+
+/* Ajuste opcional para botones específicos si quieres que resalten */
+button:nth-child(20) { /* El botón '+' */
+    background: #8c8c8c;
+    color: white;
+}
